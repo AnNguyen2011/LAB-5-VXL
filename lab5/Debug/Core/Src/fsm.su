@@ -1,0 +1,4 @@
+fsm.c:13:6:EqualRST	16	static
+fsm.c:19:6:EqualOK	16	static
+fsm.c:25:6:command_parser_fsm	8	static
+fsm.c:74:6:uart_communication_fsm	112	static

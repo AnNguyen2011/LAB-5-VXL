@@ -1,0 +1,6 @@
+../Core/Src/main.c:19:6:HAL_UART_RxCpltCallback	3
+../Core/Src/main.c:27:6:command_parser	13
+../Core/Src/main.c:53:6:uart_communication	6
+../Core/Src/main.c:96:6:SystemClock_Config	4
+../Core/Src/main.c:77:5:main	5
+../Core/Src/main.c:244:6:Error_Handler	1
